@@ -1,10 +1,18 @@
 # 🗺️ Route Finder — A* vs Greedy Best-First Search
 
-An interactive route planning application built with **Python** that compares two AI pathfinding algorithms — **A\*** and **Greedy Best-First Search (GBFS)** — on real road networks. Routes are visualized on an interactive map using **Folium**, with turn-by-turn directions and performance metrics displayed in a **Tkinter** GUI.
+**Compare A* and Greedy Best-First Search on the same trip across Kuala Lumpur.**
 
 > Map data is sourced from **OpenStreetMap** via OSMnx, focused on **Kuala Lumpur, Malaysia**.
 
----
+[Run the app](#-getting-started) · [Map legend](#-map-legend) · [Algorithm details](#-algorithm-details)
+
+## Workflow
+
+Enter an origin and destination in the Tkinter window. The app maps the locations to the OpenStreetMap road network, runs both searches, and opens a shared Folium map. The window reports distance and computation time for each route and provides separate turn-by-turn directions.
+
+## Example walkthrough
+
+Plan a trip from **KLCC, Kuala Lumpur** to **Brickfields, Kuala Lumpur**. On the map, look for the blue A* and red Greedy Best-First Search lines. Compare the distances and computation times in the app, then open each route's details to see where the directions differ.
 
 ## ✨ Features
 
